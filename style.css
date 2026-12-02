@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e0f2fe;
+    display: flex;
+    justify-content: center;
+    padding: 50px 15px;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    width: 350px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+    color: #0369a1;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    min-width: 0;
+}
+
+button {
+    padding: 10px;
+    background: #0284c7;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-top: 10px;
+    background: #f1f5f9;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.delete {
+    background: red;
+}
