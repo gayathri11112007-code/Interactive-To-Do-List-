@@ -1,56 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
-    background: #e0f2fe;
-    display: flex;
-    justify-content: center;
-    padding: 50px 15px;
+    background: linear-gradient(135deg, #38bdf8, #1e40af);
+    min-height: 100vh;
+    padding: 30px 15px;
 }
 
 .container {
+    max-width: 850px;
+    margin: auto;
     background: white;
-    padding: 25px;
-    width: 350px;
-    border-radius: 10px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
 }
 
 h1 {
-    text-align: center;
-    color: #0369a1;
+    color: #1e40af;
+    margin-bottom: 25px;
 }
 
-.input-area {
+.search-box {
     display: flex;
+    justify-content: center;
     gap: 10px;
+    margin-bottom: 20px;
 }
 
 input {
-    flex: 1;
-    padding: 10px;
+    padding: 12px;
+    width: 65%;
     min-width: 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
 }
 
 button {
-    padding: 10px;
-    background: #0284c7;
+    padding: 12px 20px;
+    background: #2563eb;
     color: white;
     border: none;
+    border-radius: 6px;
     cursor: pointer;
 }
 
-li {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 12px;
-    margin-top: 10px;
-    background: #f1f5f9;
+button:hover {
+    background: #1d4ed8;
 }
 
-.completed {
-    text-decoration: line-through;
-    color: gray;
+#message {
+    color: #dc2626;
+    margin: 12px;
 }
 
-.delete {
-    background: red;
+.current-weather {
+    background: #e0f2fe;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.current-weather h1 {
+    font-size: 45px;
+    margin: 15px;
+}
+
+#weatherIcon {
+    font-size: 55px;
+    margin: 15px;
+}
+
+.current-weather p {
+    margin: 10px;
+}
+
+.forecast-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.forecast-card {
+    background: #eff6ff;
+    padding: 15px 8px;
+    border-radius: 10px;
+}
+
+.forecast-card p {
+    margin: 8px 0;
+}
+
+@media (max-width: 600px) {
+    .forecast-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .container {
+        padding: 20px 12px;
+    }
 }

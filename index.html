@@ -1,24 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My To-Do List</title>
+    <title>Weather Dashboard</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <div class="container">
-        <h1>My To-Do List</h1>
+    <main class="container">
 
-        <div class="input-area">
-            <input type="text" id="taskInput" placeholder="Enter your task">
-            <button id="addBtn">Add</button>
+        <h1>Weather Dashboard 🌤️</h1>
+
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city name">
+            <button id="searchBtn">Search</button>
         </div>
 
-        <ul id="taskList"></ul>
-    </div>
+        <p id="message" role="status"></p>
+
+        <section id="weatherResult" hidden>
+
+            <div class="current-weather">
+                <h2 id="cityName"></h2>
+                <div id="weatherIcon"></div>
+                <h1 id="temperature"></h1>
+                <p id="description"></p>
+                <p id="humidity"></p>
+                <p id="wind"></p>
+            </div>
+
+            <h2>5-Day Forecast</h2>
+
+            <div id="forecast" class="forecast-container"></div>
+
+        </section>
+
+    </main>
 
     <script src="script.js"></script>
+
 </body>
 </html>
